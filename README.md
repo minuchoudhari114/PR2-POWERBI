@@ -20,7 +20,7 @@
 
 **Designed & Developed by Minakshi Choudhari**
 
-<img src="PASTE_FRONT_PAGE_IMAGE_LINK_HERE" alt="Myntra Dashboard Front Page" width="100%">
+<img src="C:\Users\minaxi\OneDrive\Pictures\Screenshots" alt="Myntra Dashboard Front Page" width="100%">
 
 *Welcome to the Myntra Sales & Inventory Analytics Dashboard.*
 
