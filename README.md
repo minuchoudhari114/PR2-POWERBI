@@ -27,8 +27,8 @@
 ---
 
 ### 📊 2. SALES OVERVIEW DASHBOARD
+<img width="1457" height="811" alt="p22 2" src="https://github.com/user-attachments/assets/98fe2b8f-c5ee-49f4-82ef-360b72524676" />
 
-<img src="PASTE_SALES_OVERVIEW_IMAGE_LINK_HERE" alt="Sales Overview Dashboard" width="100%">
 
 **Key Highlights:**
 - Total Orders
@@ -43,7 +43,8 @@
 
 ### 📦 3. PRODUCT & INVENTORY DASHBOARD
 
-<img src="PASTE_PRODUCT_INVENTORY_IMAGE_LINK_HERE" alt="Product and Inventory Dashboard" width="100%">
+<img width="1431" height="764" alt="pr2(3)" src="https://github.com/user-attachments/assets/1264ef16-0307-4a27-a977-ecd9610bdded" />
+
 
 **Key Highlights:**
 - Total Inventory
