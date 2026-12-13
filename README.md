@@ -19,7 +19,8 @@
 ### 🏠 1. MAIN FRONT PAGE
 
 **Designed & Developed by Minakshi Choudhari**
-<img width="1518" height="804" alt="Screenshot 2026-12-12 230554" src=C:\Users\minaxi\OneDrive\Pictures\Screenshots/>
+<img width="1437" height="764" alt="pr2(1)" src="https://github.com/user-attachments/assets/df7dbc88-6238-47a3-98ae-11688609ac3a" />
+
 
 *Welcome to the Myntra Sales & Inventory Analytics Dashboard.*
 
